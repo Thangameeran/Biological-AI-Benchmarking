@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+results/
+.env
+
+# Downloaded research evidence
+evidence/
+
+# Local credentials and environments
+.env.*
+*.pem
+*.key
